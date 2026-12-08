@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>暮嶼咖啡室 Dusk Isle Coffee | 城市裡的心靈小島</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-title">暮嶼咖啡室</span>
+                <span class="logo-sub">Dusk Isle Coffee</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#about">品牌概念</a>
+                <a href="#signatures">招牌推薦</a>
+                <a href="#menu">美味菜單</a>
+                <a href="#space">空間特色</a>
+                <a href="#location">門市交通</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-tag">精品咖啡 ‧ 手作甜點 ‧ 寧靜空間</span>
+            <h1>暮色中的小島<br>在一杯咖啡的時間裡放慢腳步</h1>
+            <p>暫時離開忙碌的都市喧囂，尋找屬於自己的片刻寧靜。</p>
+            <div id="store-status" class="status-container"></div>
+            <a href="#menu" class="btn-primary">瀏覽菜單</a>
+        </div>
+    </section>
+
+    <section id="about" class="section container">
+        <div class="section-title">
+            <h2>品牌故事</h2>
+            <span class="subtitle">ABOUT DUSK ISLE</span>
+        </div>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>「暮嶼咖啡室」由兩位熱愛咖啡與旅行的朋友共同創立。長期生活於忙碌都市的兩人，深刻感受一天結束後屬於自己的時間極為珍貴。</p>
+                <p><strong>「暮」</strong> 代表傍晚，是一天最忙碌的時光逐漸沉澱下來的時刻；<strong>「嶼」</strong> 則象徵一座遠離喧囂的小島。「暮嶼」代表著城市裡的一座小島，讓人在咖啡香氣中安靜放鬆、與自己相處。</p>
+            </div>
+            <div class="about-highlights">
+                <div class="highlight-item">
+                    <h4>精選精品豆</h4>
+                    <p>嚴選高品質咖啡豆，精心沖煮義式咖啡與手沖咖啡。</p>
+                </div>
+                <div class="highlight-item">
+                    <h4>手作限量甜點</h4>
+                    <p>每日提供少量手作甜點，堅持新鮮與最高品質。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="signatures" class="section bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>招牌主打</h2>
+                <span class="subtitle">SIGNATURE ITEMS</span>
+            </div>
+            <div class="card-grid">
+                <div class="card">
+                    <div class="card-body">
+                        <h3>暮嶼拿鐵</h3>
+                        <p class="tag">招牌義式</p>
+                        <p>獨家比例特調，濃郁濃縮咖啡與絲滑鮮奶交織出的溫暖風味。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-body">
+                        <h3>海風手沖</h3>
+                        <p class="tag">精選手沖</p>
+                        <p>嚴選單品咖啡豆，展現層次豐富的果酸與清爽餘韻。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-body">
+                        <h3>焦糖栗子布丁</h3>
+                        <p class="tag">手作甜點</p>
+                        <p>綿密細緻的口感，搭配苦甜適中的手炒焦糖與栗子香氣。</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-body">
+                        <h3>晨光可頌</h3>
+                        <p class="tag">酥脆輕食</p>
+                        <p>外酥內軟、奶油香氣滿溢，適合搭配咖啡的輕盈美賞。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="section container">
+        <div class="section-title">
+            <h2>咖啡菜單</h2>
+            <span class="subtitle">COFFEE MENU</span>
+        </div>
+        
+        <div class="menu-filters">
+            <button class="filter-btn active" data-category="all">全部品項</button>
+            <button class="filter-btn" data-category="espresso">義式咖啡</button>
+            <button class="filter-btn" data-category="pourover">手沖與特調</button>
+            <button class="filter-btn" data-category="dessert">手作甜點</button>
+        </div>
+
+        <div class="menu-list">
+            <div class="menu-item" data-category="espresso">
+                <div class="menu-info">
+                    <span class="menu-name">美式咖啡</span>
+                    <span class="menu-dots"></span>
+                    <span class="menu-price">NT $110</span>
+                </div>
+            </div>
+            <div class="menu-item" data-category="espresso">
+                <div class="menu-info">
+                    <span class="menu-name">拿鐵咖啡</span>
+                    <span class="menu-dots"></span>
+                    <span class="menu-price">NT $140</span>
+                </div>
+            </div>
+            <div class="menu-item" data-category="pourover">
+                <div class="menu-info">
+                    <span class="menu-name">暮嶼焦糖拿鐵</span>
+                    <span class="menu-dots"></span>
+                    <span class="menu-price">NT $160</span>
+                </div>
+            </div>
+            <div class="menu-item" data-category="espresso">
+                <div class="menu-info">
+                    <span class="menu-name">摩卡咖啡</span>
+                    <span class="menu-dots"></span>
+                    <span class="menu-price">NT $150</span>
+                </div>
+            </div>
+            <div class="menu-item" data-category="espresso">
+                <div class="menu-info">
+                    <span class="menu-name">濃縮咖啡</span>
+                    <span class="menu-dots"></span>
+                    <span class="menu-price">NT $90</span>
+                </div>
+            </div>
+            <div class="menu-item" data-category="dessert">
+                <div class="menu-info">
+                    <span class="menu-name">焦糖栗子布丁</span>
+                    <span class="menu-dots"></span>
+                    <span class="menu-price">NT $120</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="space" class="section bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>空間與設施</h2>
+                <span class="subtitle">SPACE & AMBIANCE</span>
+            </div>
+            <div class="space-features">
+                <div class="space-box">
+                    <div class="icon">🪑</div>
+                    <h3>約 30 席座位</h3>
+                    <p>配置單人座、雙人座與多人座，獨處或同行皆有合適角落。</p>
+                </div>
+                <div class="space-box">
+                    <div class="icon">☀️</div>
+                    <h3>自然光窗邊座</h3>
+                    <p>大面窗戶引入明亮採光，是享受陽光與景致的熱門區域。</p>
+                </div>
+                <div class="space-box">
+                    <div class="icon">📚</div>
+                    <h3>閱讀角落</h3>
+                    <p>精選書籍與雜誌供自由翻閱，沉浸在文字與咖啡香中。</p>
+                </div>
+                <div class="space-box">
+                    <div class="icon">💻</div>
+                    <h3>工作友善區</h3>
+                    <p>提供免費 Wi-Fi 與部分插座，適合短期閱讀與專注思考。</p>
+                </div>
+            </div>
+            <p class="music-note">店內播映爵士 (Jazz)、Lo-fi 與輕音樂，維持安靜舒適的休憩質感。</p>
+        </div>
+    </section>
+
+    <section id="location" class="section container">
+        <div class="section-title">
+            <h2>營業與交通資訊</h2>
+            <span class="subtitle">VISIT US</span>
+        </div>
+        <div class="location-grid">
+            <div class="info-card">
+                <h3>營業時間與電話</h3>
+                <ul class="info-list">
+                    <li><strong>營業時間：</strong>週一、週三～週日 10:00–19:00</li>
+                    <li><strong>公休日：</strong>每週二公休</li>
+                    <li><strong>最後點餐：</strong>18:30</li>
+                    <li><strong>聯絡電話：</strong>04-2588-7316</li>
+                </ul>
+                <a href="#" class="btn-map">📍 在 Google 地圖開啟導航</a>
+            </div>
+            <div class="info-card">
+                <h3>交通指引與停車</h3>
+                <ul class="info-list">
+                    <li><strong>捷運大眾運輸：</strong>搭乘「晴嶼市民線」至「月光路口站」，步行約 5 分鐘。</li>
+                    <li><strong>公車：</strong>搭乘 12、28、36 號公車至「暮嶼咖啡站」下車。</li>
+                    <li><strong>停車資訊：</strong>店後 8 格機車位；門口自行車停放區；附近設有月光路公共停車場。</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>© 2026 暮嶼咖啡室 Dusk Isle Coffee. All Rights Reserved.</p>
+            <p class="footer-sub">城市裡的一座小島 ‧ 在一杯咖啡的時間裡放慢腳步</p>
+        </div>
+    </footer>
+
+    <div class="mobile-bottom-bar">
+        <a href="tel:0425887316" class="mobile-btn call">📞 電話預約</a>
+        <a href="#" class="mobile-btn nav">📍 地圖導航</a>
+    </div>
+
+    <button id="back-to-top" title="回到頂部">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
